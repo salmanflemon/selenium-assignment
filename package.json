@@ -1,0 +1,1 @@
+{"author":"salman","dependencies":{"selenium-webdriver":"^4.55.0"},"description":"This is our first selenium automation assignment by JS.","devDependencies":{"mocha":"^12.0.3"},"license":"ISC","name":"selenium-assignment","scripts":{"test":"mocha tests/DynamicControlsTest.js --timeout 30000"},"type":"module","version":"1.0.0"}
